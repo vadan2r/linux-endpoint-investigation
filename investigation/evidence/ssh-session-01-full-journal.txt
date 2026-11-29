@@ -1,0 +1,1090 @@
+nov 28 17:58:13 DebEI sshd-session[3299]: Accepted password for rdg from 192.168.50.10 port 34020 ssh2
+nov 28 17:58:13 DebEI sshd-session[3299]: pam_unix(sshd:session): session opened for user rdg(uid=1000) by rdg(uid=0)
+nov 28 17:58:13 DebEI systemd-logind[720]: New session 4 of user rdg.
+nov 28 17:58:13 DebEI systemd[1]: Started session-4.scope - Session 4 of User rdg.
+nov 28 17:58:29 DebEI PackageKit[1136]: get-updates transaction /305_aeacccca from uid 1000 finished with success after 603ms
+nov 28 17:58:30 DebEI gnome-software[1799]: Only 0 apps for recent list, hiding
+nov 28 17:58:30 DebEI gnome-software[1799]: Only 0 apps for curated list, hiding
+nov 28 17:58:30 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:30 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:30 DebEI PackageKit[1136]: resolve transaction /306_bbceecaa from uid 1000 finished with success after 342ms
+nov 28 17:58:30 DebEI gnome-software[1799]: failed to get featured apps: no apps to show
+nov 28 17:58:31 DebEI PackageKit[1136]: resolve transaction /307_daadaecd from uid 1000 finished with success after 314ms
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI PackageKit[1136]: resolve transaction /308_eeddbcaa from uid 1000 finished with success after 280ms
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI PackageKit[1136]: resolve transaction /309_cdeebddc from uid 1000 finished with success after 241ms
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI PackageKit[1136]: resolve transaction /310_caaddecb from uid 1000 finished with success after 267ms
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:31 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI PackageKit[1136]: resolve transaction /311_dcbdeeab from uid 1000 finished with success after 270ms
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI PackageKit[1136]: resolve transaction /312_dedbeacd from uid 1000 finished with success after 259ms
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI PackageKit[1136]: resolve transaction /313_abdbecab from uid 1000 finished with success after 270ms
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:32 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI PackageKit[1136]: resolve transaction /314_eaaecbbe from uid 1000 finished with success after 282ms
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI PackageKit[1136]: resolve transaction /315_ceedebbd from uid 1000 finished with success after 242ms
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI PackageKit[1136]: get-details transaction /316_eaadcdec from uid 1000 finished with success after 251ms
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_string(): requires valid UTF-8
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_new_variant: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_end: assertion 'GVSB(builder)->offset >= GVSB(builder)->min_items' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_get_type: assertion 'value != NULL' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_type_is_subtype_of: assertion 'g_variant_type_check (type)' failed
+nov 28 17:58:33 DebEI packagekitd[1136]: g_variant_builder_add_value: assertion '!GVSB(builder)->expected_type || g_variant_is_of_type (value, GVSB(builder)->expected_type)' failed
+nov 28 17:58:33 DebEI PackageKit[1136]: get-updates transaction /317_bdeccadb from uid 1000 finished with success after 400ms
+nov 28 18:00:30 DebEI sshd-session[3299]: syslogin_perform_logout: logout() returned an error
+nov 28 18:00:30 DebEI sshd-session[3309]: Received disconnect from 192.168.50.10 port 34020:11: disconnected by user
+nov 28 18:00:30 DebEI sshd-session[3309]: Disconnected from user rdg 192.168.50.10 port 34020
+nov 28 18:00:30 DebEI sshd-session[3299]: pam_unix(sshd:session): session closed for user rdg
+nov 28 18:00:30 DebEI systemd[1]: session-4.scope: Deactivated successfully.
+nov 28 18:00:30 DebEI systemd-logind[720]: Session 4 logged out. Waiting for processes to exit.
+nov 28 18:00:30 DebEI systemd-logind[720]: Removed session 4.

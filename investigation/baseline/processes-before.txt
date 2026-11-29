@@ -1,0 +1,183 @@
+USER         PID    PPID                  STARTED STAT COMMAND         COMMAND
+root           1       0 sáb nov 28 12:55:29 2026 Ss   systemd         /sbin/init
+root           2       0 sáb nov 28 12:55:29 2026 S    kthreadd        [kthreadd]
+root           3       2 sáb nov 28 12:55:29 2026 S    pool_workqueue_ [pool_workqueue_release]
+root           4       2 sáb nov 28 12:55:29 2026 I<   kworker/R-kvfre [kworker/R-kvfree_rcu_reclaim]
+root           5       2 sáb nov 28 12:55:29 2026 I<   kworker/R-rcu_g [kworker/R-rcu_gp]
+root           6       2 sáb nov 28 12:55:29 2026 I<   kworker/R-sync_ [kworker/R-sync_wq]
+root           7       2 sáb nov 28 12:55:29 2026 I<   kworker/R-slub_ [kworker/R-slub_flushwq]
+root           8       2 sáb nov 28 12:55:29 2026 I<   kworker/R-netns [kworker/R-netns]
+root          11       2 sáb nov 28 12:55:29 2026 I<   kworker/0:0H-ev [kworker/0:0H-events_highpri]
+root          13       2 sáb nov 28 12:55:29 2026 I<   kworker/R-mm_pe [kworker/R-mm_percpu_wq]
+root          14       2 sáb nov 28 12:55:29 2026 I    rcu_tasks_kthre [rcu_tasks_kthread]
+root          15       2 sáb nov 28 12:55:29 2026 I    rcu_tasks_rude_ [rcu_tasks_rude_kthread]
+root          16       2 sáb nov 28 12:55:29 2026 I    rcu_tasks_trace [rcu_tasks_trace_kthread]
+root          17       2 sáb nov 28 12:55:29 2026 S    ksoftirqd/0     [ksoftirqd/0]
+root          18       2 sáb nov 28 12:55:29 2026 I    rcu_preempt     [rcu_preempt]
+root          19       2 sáb nov 28 12:55:29 2026 S    rcu_exp_par_gp_ [rcu_exp_par_gp_kthread_worker/0]
+root          20       2 sáb nov 28 12:55:29 2026 S    rcu_exp_gp_kthr [rcu_exp_gp_kthread_worker]
+root          21       2 sáb nov 28 12:55:29 2026 S    migration/0     [migration/0]
+root          22       2 sáb nov 28 12:55:29 2026 S    idle_inject/0   [idle_inject/0]
+root          23       2 sáb nov 28 12:55:29 2026 S    cpuhp/0         [cpuhp/0]
+root          24       2 sáb nov 28 12:55:29 2026 S    cpuhp/1         [cpuhp/1]
+root          25       2 sáb nov 28 12:55:29 2026 S    idle_inject/1   [idle_inject/1]
+root          26       2 sáb nov 28 12:55:29 2026 S    migration/1     [migration/1]
+root          27       2 sáb nov 28 12:55:29 2026 S    ksoftirqd/1     [ksoftirqd/1]
+root          28       2 sáb nov 28 12:55:29 2026 I    kworker/1:0-eve [kworker/1:0-events]
+root          29       2 sáb nov 28 12:55:29 2026 I<   kworker/1:0H-ev [kworker/1:0H-events_highpri]
+root          32       2 sáb nov 28 12:55:29 2026 S    kdevtmpfs       [kdevtmpfs]
+root          33       2 sáb nov 28 12:55:29 2026 I<   kworker/R-inet_ [kworker/R-inet_frag_wq]
+root          34       2 sáb nov 28 12:55:29 2026 S    kauditd         [kauditd]
+root          35       2 sáb nov 28 12:55:29 2026 S    khungtaskd      [khungtaskd]
+root          36       2 sáb nov 28 12:55:29 2026 S    oom_reaper      [oom_reaper]
+root          37       2 sáb nov 28 12:55:29 2026 I    kworker/u8:2-ev [kworker/u8:2-events_unbound]
+root          38       2 sáb nov 28 12:55:29 2026 I<   kworker/R-write [kworker/R-writeback]
+root          39       2 sáb nov 28 12:55:29 2026 S    kcompactd0      [kcompactd0]
+root          40       2 sáb nov 28 12:55:29 2026 SN   ksmd            [ksmd]
+root          41       2 sáb nov 28 12:55:29 2026 SN   khugepaged      [khugepaged]
+root          42       2 sáb nov 28 12:55:29 2026 I<   kworker/R-kinte [kworker/R-kintegrityd]
+root          43       2 sáb nov 28 12:55:29 2026 I<   kworker/R-kbloc [kworker/R-kblockd]
+root          44       2 sáb nov 28 12:55:29 2026 I<   kworker/R-blkcg [kworker/R-blkcg_punt_bio]
+root          45       2 sáb nov 28 12:55:29 2026 S    irq/9-acpi      [irq/9-acpi]
+root          47       2 sáb nov 28 12:55:29 2026 I<   kworker/R-tpm_d [kworker/R-tpm_dev_wq]
+root          48       2 sáb nov 28 12:55:29 2026 I<   kworker/R-edac- [kworker/R-edac-poller]
+root          49       2 sáb nov 28 12:55:29 2026 I<   kworker/R-devfr [kworker/R-devfreq_wq]
+root          50       2 sáb nov 28 12:55:29 2026 I<   kworker/R-quota [kworker/R-quota_events_unbound]
+root          51       2 sáb nov 28 12:55:29 2026 I<   kworker/0:1H-kb [kworker/0:1H-kblockd]
+root          52       2 sáb nov 28 12:55:29 2026 S    kswapd0         [kswapd0]
+root          59       2 sáb nov 28 12:55:29 2026 I<   kworker/R-kthro [kworker/R-kthrotld]
+root          63       2 sáb nov 28 12:55:29 2026 I<   kworker/R-acpi_ [kworker/R-acpi_thermal_pm]
+root          64       2 sáb nov 28 12:55:29 2026 I<   kworker/R-mld   [kworker/R-mld]
+root          66       2 sáb nov 28 12:55:29 2026 I<   kworker/1:1H-kb [kworker/1:1H-kblockd]
+root          67       2 sáb nov 28 12:55:29 2026 I<   kworker/R-ipv6_ [kworker/R-ipv6_addrconf]
+root          72       2 sáb nov 28 12:55:29 2026 I<   kworker/R-kstrp [kworker/R-kstrp]
+root         179       2 sáb nov 28 12:55:29 2026 I<   kworker/R-ata_s [kworker/R-ata_sff]
+root         180       2 sáb nov 28 12:55:29 2026 S    scsi_eh_0       [scsi_eh_0]
+root         181       2 sáb nov 28 12:55:29 2026 I<   kworker/R-scsi_ [kworker/R-scsi_tmf_0]
+root         182       2 sáb nov 28 12:55:29 2026 S    scsi_eh_1       [scsi_eh_1]
+root         183       2 sáb nov 28 12:55:29 2026 I<   kworker/R-scsi_ [kworker/R-scsi_tmf_1]
+root         184       2 sáb nov 28 12:55:29 2026 I    kworker/u8:3-fl [kworker/u8:3-flush-8:0]
+root         186       2 sáb nov 28 12:55:29 2026 I    kworker/u8:5-ev [kworker/u8:5-events_unbound]
+root         187       2 sáb nov 28 12:55:29 2026 S    scsi_eh_2       [scsi_eh_2]
+root         188       2 sáb nov 28 12:55:29 2026 I<   kworker/R-scsi_ [kworker/R-scsi_tmf_2]
+root         191       2 sáb nov 28 12:55:30 2026 S    irq/18-vmwgfx   [irq/18-vmwgfx]
+root         192       2 sáb nov 28 12:55:30 2026 I<   kworker/R-ttm   [kworker/R-ttm]
+root         230       2 sáb nov 28 12:55:31 2026 S    jbd2/sda1-8     [jbd2/sda1-8]
+root         231       2 sáb nov 28 12:55:31 2026 I<   kworker/R-ext4- [kworker/R-ext4-rsv-conversion]
+root         283       1 sáb nov 28 12:55:32 2026 Ss   systemd-journal /usr/lib/systemd/systemd-journald
+root         325       1 sáb nov 28 12:55:32 2026 Ss   systemd-udevd   /usr/lib/systemd/systemd-udevd
+root         332       2 sáb nov 28 12:55:32 2026 S    psimon          [psimon]
+root         372       2 sáb nov 28 12:55:33 2026 I<   kworker/R-crypt [kworker/R-cryptd]
+root         374       2 sáb nov 28 12:55:33 2026 I<   kworker/R-iprt- [kworker/R-iprt-VBoxWQueue]
+systemd+     567       1 sáb nov 28 12:55:33 2026 Ssl  systemd-timesyn /usr/lib/systemd/systemd-timesyncd
+root         666       1 sáb nov 28 12:55:33 2026 Ssl  accounts-daemon /usr/libexec/accounts-daemon
+avahi        668       1 sáb nov 28 12:55:33 2026 Ss   avahi-daemon    avahi-daemon: running [DebEI.local]
+root         672       1 sáb nov 28 12:55:33 2026 Ss   cron            /usr/sbin/cron -f
+message+     675       1 sáb nov 28 12:55:33 2026 Ss   dbus-daemon     /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         690       1 sáb nov 28 12:55:33 2026 SLsl low-memory-moni /usr/libexec/low-memory-monitor
+polkitd      697       1 sáb nov 28 12:55:33 2026 Ssl  polkitd         /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+root         700       1 sáb nov 28 12:55:33 2026 Ssl  switcheroo-cont /usr/libexec/switcheroo-control
+root         702       1 sáb nov 28 12:55:33 2026 Ss   systemd-logind  /usr/lib/systemd/systemd-logind
+root         703       1 sáb nov 28 12:55:33 2026 Ssl  udisksd         /usr/libexec/udisks2/udisksd
+avahi        723     668 sáb nov 28 12:55:33 2026 S    avahi-daemon    avahi-daemon: chroot helper
+root         746       2 sáb nov 28 12:55:33 2026 S    psimon          [psimon]
+root         796       1 sáb nov 28 12:55:34 2026 Ssl  NetworkManager  /usr/sbin/NetworkManager --no-daemon
+root         811       1 sáb nov 28 12:55:34 2026 Ss   wpa_supplicant  /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         826       1 sáb nov 28 12:55:34 2026 Ssl  ModemManager    /usr/sbin/ModemManager
+root         921       1 sáb nov 28 12:55:34 2026 Sl   VBoxDRMClient   /usr/bin/VBoxDRMClient
+root         924       1 sáb nov 28 12:55:34 2026 Sl   VBoxService     /usr/sbin/VBoxService --pidfile /var/run/vboxadd-service.sh
+root         958       1 sáb nov 28 12:55:34 2026 Ssl  gdm3            /usr/sbin/gdm3
+root         977       2 sáb nov 28 12:55:34 2026 S    psimon          [psimon]
+rtkit       1014       1 sáb nov 28 12:55:35 2026 SNsl rtkit-daemon    /usr/libexec/rtkit-daemon
+colord      1087       1 sáb nov 28 12:55:36 2026 Ssl  colord          /usr/libexec/colord
+root        1124       1 sáb nov 28 12:55:36 2026 Ssl  upowerd         /usr/libexec/upowerd
+root        1429       1 sáb nov 28 12:55:37 2026 Ssl  power-profiles- /usr/libexec/power-profiles-daemon
+root        1503     958 sáb nov 28 12:55:41 2026 Sl   gdm-session-wor gdm-session-worker [pam/gdm-password]
+root        1508       2 sáb nov 28 12:55:43 2026 I<   kworker/u9:1-tt [kworker/u9:1-ttm]
+rdg         1514       1 sáb nov 28 12:55:51 2026 Ss   systemd         /usr/lib/systemd/systemd --user
+rdg         1516    1514 sáb nov 28 12:55:51 2026 S    (sd-pam)        (sd-pam)
+rdg         1536    1514 sáb nov 28 12:55:51 2026 Ss   dbus-daemon     /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+rdg         1538    1514 sáb nov 28 12:55:51 2026 S<sl pipewire        /usr/bin/pipewire
+rdg         1539    1514 sáb nov 28 12:55:51 2026 Ssl  pipewire        /usr/bin/pipewire -c filter-chain.conf
+rdg         1540    1514 sáb nov 28 12:55:51 2026 S<sl wireplumber     /usr/bin/wireplumber
+rdg         1541    1514 sáb nov 28 12:55:51 2026 S<sl pipewire-pulse  /usr/bin/pipewire-pulse
+rdg         1542    1514 sáb nov 28 12:55:51 2026 SLsl gnome-keyring-d /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+rdg         1543    1514 sáb nov 28 12:55:51 2026 Ss   mpris-proxy     /usr/bin/mpris-proxy
+rdg         1564    1503 sáb nov 28 12:55:52 2026 Ssl+ gdm-wayland-ses /usr/libexec/gdm-wayland-session /usr/bin/gnome-session
+rdg         1574    1564 sáb nov 28 12:55:52 2026 Sl+  gnome-session-b /usr/libexec/gnome-session-binary
+rdg         1626    1514 sáb nov 28 12:55:52 2026 Ssl  gcr-ssh-agent   /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+rdg         1627    1514 sáb nov 28 12:55:52 2026 Ssl  gnome-session-c /usr/libexec/gnome-session-ctl --monitor
+rdg         1628    1514 sáb nov 28 12:55:52 2026 Ss   ssh-agent       /usr/bin/ssh-agent -D
+rdg         1641    1514 sáb nov 28 12:55:52 2026 Ssl  gvfsd           /usr/libexec/gvfsd
+rdg         1647    1514 sáb nov 28 12:55:52 2026 Sl   gvfsd-fuse      /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+rdg         1649    1514 sáb nov 28 12:55:52 2026 Ssl  gnome-session-b /usr/libexec/gnome-session-binary --systemd-service --session=gnome
+rdg         1681    1649 sáb nov 28 12:55:52 2026 Sl   at-spi-bus-laun /usr/libexec/at-spi-bus-launcher --launch-immediately
+rdg         1684    1514 sáb nov 28 12:55:52 2026 Rsl  gnome-shell     /usr/bin/gnome-shell
+rdg         1696    1681 sáb nov 28 12:55:52 2026 S    dbus-daemon     /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+rdg         1718    1514 sáb nov 28 12:55:52 2026 Sl   at-spi2-registr /usr/libexec/at-spi2-registryd --use-gnome-session
+rdg         1732    1514 sáb nov 28 12:55:53 2026 Sl   gnome-shell-cal /usr/libexec/gnome-shell-calendar-server
+rdg         1733    1514 sáb nov 28 12:55:53 2026 Ssl  xdg-permission- /usr/libexec/xdg-permission-store
+rdg         1745    1514 sáb nov 28 12:55:53 2026 Ssl  evolution-sourc /usr/libexec/evolution-source-registry
+rdg         1755    1514 sáb nov 28 12:55:53 2026 Sl   gjs             /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+rdg         1757    1684 sáb nov 28 12:55:53 2026 S    Xwayland        /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.5XOHZ3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+rdg         1765    1514 sáb nov 28 12:55:53 2026 Ssl  ibus-daemon     /usr/bin/ibus-daemon --panel disable
+rdg         1766    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-a11y-settin /usr/libexec/gsd-a11y-settings
+rdg         1767    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-color       /usr/libexec/gsd-color
+rdg         1771    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-datetime    /usr/libexec/gsd-datetime
+rdg         1774    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-housekeepin /usr/libexec/gsd-housekeeping
+rdg         1775    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-keyboard    /usr/libexec/gsd-keyboard
+rdg         1777    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-media-keys  /usr/libexec/gsd-media-keys
+rdg         1782    1649 sáb nov 28 12:55:53 2026 Sl   gsd-disk-utilit /usr/libexec/gsd-disk-utility-notify
+rdg         1793    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-power       /usr/libexec/gsd-power
+rdg         1798    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-print-notif /usr/libexec/gsd-print-notifications
+rdg         1802    1649 sáb nov 28 12:55:53 2026 Sl   gnome-software  /usr/bin/gnome-software --gapplication-service
+rdg         1810    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-rfkill      /usr/libexec/gsd-rfkill
+rdg         1811    1649 sáb nov 28 12:55:53 2026 Sl   evolution-alarm /usr/libexec/evolution-data-server/evolution-alarm-notify
+rdg         1820    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-screensaver /usr/libexec/gsd-screensaver-proxy
+rdg         1832    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-sharing     /usr/libexec/gsd-sharing
+rdg         1837    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-smartcard   /usr/libexec/gsd-smartcard
+rdg         1844    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-sound       /usr/libexec/gsd-sound
+rdg         1850    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-usb-protect /usr/libexec/gsd-usb-protection
+rdg         1857    1514 sáb nov 28 12:55:53 2026 Ssl  gsd-wacom       /usr/libexec/gsd-wacom
+rdg         1902    1765 sáb nov 28 12:55:53 2026 Sl   ibus-dconf      /usr/libexec/ibus-dconf
+rdg         1904    1765 sáb nov 28 12:55:53 2026 Sl   ibus-extension- /usr/libexec/ibus-extension-gtk3
+rdg         1905    1514 sáb nov 28 12:55:53 2026 Sl   goa-daemon      /usr/libexec/goa-daemon
+rdg         1914    1514 sáb nov 28 12:55:53 2026 Sl   ibus-portal     /usr/libexec/ibus-portal
+rdg         1947    1514 sáb nov 28 12:55:53 2026 Sl   gsd-printer     /usr/libexec/gsd-printer
+rdg         1974    1514 sáb nov 28 12:55:54 2026 Ssl  evolution-calen /usr/libexec/evolution-calendar-factory
+rdg         1977    1514 sáb nov 28 12:55:54 2026 Sl   gjs             /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+rdg         1991    1514 sáb nov 28 12:55:54 2026 Sl   goa-identity-se /usr/libexec/goa-identity-service
+rdg         2007    1514 sáb nov 28 12:55:54 2026 Ssl  gvfs-udisks2-vo /usr/libexec/gvfs-udisks2-volume-monitor
+rdg         2012    1514 sáb nov 28 12:55:54 2026 Ssl  evolution-addre /usr/libexec/evolution-addressbook-factory
+rdg         2023    1514 sáb nov 28 12:55:54 2026 Ssl  gvfs-afc-volume /usr/libexec/gvfs-afc-volume-monitor
+rdg         2034    1514 sáb nov 28 12:55:54 2026 Ssl  gvfs-goa-volume /usr/libexec/gvfs-goa-volume-monitor
+rdg         2043    1514 sáb nov 28 12:55:54 2026 Ssl  gvfs-mtp-volume /usr/libexec/gvfs-mtp-volume-monitor
+rdg         2048    1514 sáb nov 28 12:55:54 2026 Ssl  gvfs-gphoto2-vo /usr/libexec/gvfs-gphoto2-volume-monitor
+rdg         2058    1765 sáb nov 28 12:55:54 2026 Sl   ibus-engine-sim /usr/libexec/ibus-engine-simple
+rdg         2093    1514 sáb nov 28 12:55:54 2026 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal
+rdg         2100    1514 sáb nov 28 12:55:54 2026 Ssl  xdg-document-po /usr/libexec/xdg-document-portal
+root        2107    2100 sáb nov 28 12:55:54 2026 Ss   fusermount3     fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+rdg         2123    1514 sáb nov 28 12:55:54 2026 Ssl  gsd-xsettings   /usr/libexec/gsd-xsettings
+rdg         2133    1514 sáb nov 28 12:55:55 2026 SNsl localsearch-3   /usr/libexec/localsearch-3
+rdg         2134    1514 sáb nov 28 12:55:55 2026 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal-gnome
+rdg         2154    1684 sáb nov 28 12:55:55 2026 Sl   mutter-x11-fram /usr/libexec/mutter-x11-frames
+rdg         2158    1514 sáb nov 28 12:55:55 2026 S    VBoxClient      /usr/bin/VBoxClient --clipboard
+rdg         2160    2158 sáb nov 28 12:55:55 2026 Sl   VBoxClient      /usr/bin/VBoxClient --clipboard
+rdg         2184    1514 sáb nov 28 12:55:55 2026 S    VBoxClient      /usr/bin/VBoxClient --vmsvga-session
+rdg         2185    2184 sáb nov 28 12:55:55 2026 Sl   VBoxClient      /usr/bin/VBoxClient --vmsvga-session
+rdg         2191    1514 sáb nov 28 12:55:55 2026 Sl   ibus-x11        /usr/libexec/ibus-x11
+rdg         2259    1514 sáb nov 28 12:55:55 2026 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal-gtk
+rdg         2342    1684 sáb nov 28 12:56:03 2026 Sl   xfce4-terminal  /usr/bin/xfce4-terminal
+rdg         2358    2342 sáb nov 28 12:56:04 2026 Ss   bash            bash
+root        2432       2 sáb nov 28 12:56:20 2026 I<   kworker/u9:2-tt [kworker/u9:2-ttm]
+rdg         2496    1514 sáb nov 28 12:56:32 2026 Ssl  dconf-service   /usr/libexec/dconf-service
+rdg         2517    1514 sáb nov 28 12:56:53 2026 Ssl  gvfsd-metadata  /usr/libexec/gvfsd-metadata
+root        2596       1 sáb nov 28 12:59:05 2026 Ss   cupsd           /usr/sbin/cupsd -l
+root        2597       1 sáb nov 28 12:59:05 2026 Ssl  cups-browsed    /usr/sbin/cups-browsed
+root        2685       2 sáb nov 28 13:16:55 2026 I    kworker/1:1-ata [kworker/1:1-ata_sff]
+root        2690       2 sáb nov 28 13:17:13 2026 I    kworker/0:2-ata [kworker/0:2-ata_sff]
+root        2731       2 sáb nov 28 13:22:20 2026 I    kworker/0:0-eve [kworker/0:0-events]
+root        2746       2 sáb nov 28 13:27:20 2026 I    kworker/1:2-ata [kworker/1:2-ata_sff]
+root        2747       2 sáb nov 28 13:27:33 2026 I    kworker/0:1-ata [kworker/0:1-ata_sff]
+root        2749       2 sáb nov 28 13:28:15 2026 I<   kworker/u9:0    [kworker/u9:0]
+rdg         2821    2358 sáb nov 28 13:31:43 2026 R+   ps              ps -eo user,pid,ppid,lstart,stat,comm,args --sort=pid

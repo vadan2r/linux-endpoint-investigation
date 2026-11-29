@@ -1,0 +1,27 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Virtual machines
+*.vdi
+*.vbox
+*.vbox-prev
+*.vmdk
+*.ova
+*.ovf
+
+# Packet captures
+*.pcap
+*.pcapng
+
+# Temporary and cache files
+*.tmp
+*.swp
+*.log
+__pycache__/
+*.py[cod]

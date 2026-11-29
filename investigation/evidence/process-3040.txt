@@ -1,0 +1,17 @@
+=== CAPTURE TIME ===
+2026-11-28T15:36:35-03:00
+
+=== PROCESS DETAILS ===
+USER         PID    PPID                  STARTED     ELAPSED STAT COMMAND         COMMAND
+rdg         2358    2342 sáb nov 28 12:56:04 2026    02:40:31 Ss   bash            bash
+rdg         3039    2358 sáb nov 28 15:22:07 2026       14:27 S+   sh              sh -c python3 /tmp/p3_process_sim.py
+rdg         3040    3039 sáb nov 28 15:22:07 2026       14:27 S+   python3         python3 /tmp/p3_process_sim.py
+
+=== PROCESS TREE ===
+systemd,1
+  `-systemd,1514 --user
+      `-gnome-shell,1684
+          `-xfce4-terminal,2342
+              `-bash,2358
+                  `-sh,3039 -c python3 /tmp/p3_process_sim.py
+                      `-python3,3040 /tmp/p3_process_sim.py

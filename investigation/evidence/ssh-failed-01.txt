@@ -1,0 +1,4 @@
+nov 28 18:06:39 DebEI unix_chkpwd[3393]: password check failed for user (rdg)
+nov 28 18:06:39 DebEI sshd-session[3391]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.50.10  user=rdg
+nov 28 18:06:41 DebEI sshd-session[3391]: Failed password for rdg from 192.168.50.10 port 42130 ssh2
+nov 28 18:07:17 DebEI sshd-session[3391]: Connection closed by authenticating user rdg 192.168.50.10 port 42130 [preauth]

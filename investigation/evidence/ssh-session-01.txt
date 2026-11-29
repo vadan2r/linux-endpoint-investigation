@@ -1,0 +1,6 @@
+nov 28 17:55:58 DebEI systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+nov 28 17:55:58 DebEI sshd[2981]: Server listening on 0.0.0.0 port 22.
+nov 28 17:55:58 DebEI sshd[2981]: Server listening on :: port 22.
+nov 28 17:55:58 DebEI systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+nov 28 17:58:13 DebEI sshd-session[3299]: Accepted password for rdg from 192.168.50.10 port 34020 ssh2
+nov 28 17:58:13 DebEI sshd-session[3299]: pam_unix(sshd:session): session opened for user rdg(uid=1000) by rdg(uid=0)

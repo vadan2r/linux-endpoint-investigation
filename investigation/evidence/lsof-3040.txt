@@ -1,0 +1,19 @@
+lsof: WARNING: can't stat() fuse.gvfsd-fuse file system /run/user/1000/gvfs
+      Output information may be incomplete.
+lsof: WARNING: can't stat() fuse.portal file system /run/user/1000/doc
+      Output information may be incomplete.
+COMMAND  PID USER  FD   TYPE DEVICE SIZE/OFF    NODE NAME
+python3 3040  rdg cwd    DIR    8,1     4096  787336 /home/rdg/investigation/baseline
+python3 3040  rdg rtd    DIR    8,1     4096       2 /
+python3 3040  rdg txt    REG    8,1  6832784 1216002 /usr/bin/python3.13
+python3 3040  rdg mem    REG    8,1   313388 1208726 /usr/lib/locale/aa_DJ/LC_CTYPE
+python3 3040  rdg mem    REG    8,1  1995216 1192767 /usr/lib/x86_64-linux-gnu/libc.so.6
+python3 3040  rdg mem    REG    8,1   186528 1185221 /usr/lib/x86_64-linux-gnu/libexpat.so.1.13.0
+python3 3040  rdg mem    REG    8,1   125376 1177992 /usr/lib/x86_64-linux-gnu/libz.so.1.3.1
+python3 3040  rdg mem    REG    8,1   977112 1192770 /usr/lib/x86_64-linux-gnu/libm.so.6
+python3 3040  rdg mem    REG    8,1    18568 1192700 /usr/lib/x86_64-linux-gnu/gconv/ISO8859-1.so
+python3 3040  rdg mem    REG    8,1    27028 1192756 /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+python3 3040  rdg mem    REG    8,1   225672 1192764 /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+python3 3040  rdg   0u   CHR  136,0      0t0       3 /dev/pts/0
+python3 3040  rdg   1u   CHR  136,0      0t0       3 /dev/pts/0
+python3 3040  rdg   2u   CHR  136,0      0t0       3 /dev/pts/0
